@@ -9,7 +9,6 @@ Plain HTML, CSS and JavaScript: no build step.
 - `site.js`: theme switcher, project filters, scroll fade-in
 - `img/`: screenshots
 
-To add a project, copy one `<article class="card">` block in `index.html` and set its `data-cat` (app, ai, game, hardware).
 
 Preview locally:
 
