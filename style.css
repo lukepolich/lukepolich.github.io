@@ -178,7 +178,6 @@ h1 em { font-style: normal; color: var(--accent); }
 .c-desk    { background: linear-gradient(135deg, #e0682f, #f2b33d); }
 .c-trend   { background: linear-gradient(135deg, #179a72, #6fd36a); }
 .c-tutor   { background: linear-gradient(135deg, #c43a5a, #ef7c6b); }
-.c-game    { background: linear-gradient(135deg, #1d6b3a, #2e9c5a); }
 .c-cabinet { background: linear-gradient(135deg, #a8762a, #d9b04f); }
 .c-flipper { background: linear-gradient(135deg, #e86a1f, #f59a3c); }
 [data-theme="hud"] .cover { background: var(--bg-2); border-bottom: 1px solid var(--line); }
