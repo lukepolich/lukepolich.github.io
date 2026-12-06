@@ -31,3 +31,15 @@ if ('IntersectionObserver' in window) {
     io.observe(el);
   });
 }
+
+// Click a screenshot to see it full size
+const box = document.querySelector('.lightbox');
+if (box) {
+  const big = box.querySelector('img');
+  document.querySelectorAll('a.zoom').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault(); big.src = a.href; big.alt = a.querySelector('img').alt; box.hidden = false;
+  }));
+  const close = () => { box.hidden = true; big.src = ''; };
+  box.addEventListener('click', close);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !box.hidden) close(); });
+}

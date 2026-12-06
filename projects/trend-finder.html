@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="navy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trend Finder · Luke Polich</title>
+<meta name="description" content="Reads thousands of online complaints, groups them into problems worth solving, and files them in Notion.">
+<meta property="og:title" content="Trend Finder · Luke Polich">
+<meta property="og:description" content="Reads thousands of online complaints, groups them into problems worth solving, and files them in Notion.">
+<meta property="og:image" content="https://lukepolich.github.io/img/trend/notion-board.jpg">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="project">
+
+<header class="top">
+  <a class="brand" href="../" aria-label="Home">
+    <span class="mark" aria-hidden="true">LP</span>
+    <span>Luke Polich</span>
+  </a>
+  <nav>
+    <a href="../#work">Work</a>
+    <a href="../#about">About</a>
+    <a href="https://github.com/lukepolich" rel="me">GitHub</a>
+    <div class="themes" role="group" aria-label="Theme">
+      <button data-set="navy" aria-label="Navy theme" title="Navy"></button>
+      <button data-set="hud" aria-label="HUD theme" title="HUD"></button>
+      <button data-set="light" aria-label="Light theme" title="Light"></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+<a class="back" href="../#work">← All projects</a>
+<section class="p-hero">
+  <div class="p-badge c-trend" aria-hidden="true"></div>
+  <p class="kicker">Data pipeline</p>
+  <h1>Trend Finder</h1>
+  <p class="lede">Reads thousands of online complaints, groups them into problems worth solving, and files them in Notion.</p>
+  <p class="tags"><span>Python</span><span>scikit-learn</span><span>VADER</span><span>Notion API</span><span>SQLite</span></p>
+  <dl class="p-meta"><div><dt>Status</dt><dd>Working, runs every morning</dd></div><div><dt>Collected so far</dt><dd>20,117 posts · 59 problems</dd></div><div><dt>Sources</dt><dd>Reddit, Hacker News, App Store reviews, Google News and Trends</dd></div></dl>
+</section>
+
+<section class="gallery" aria-label="Screenshots"><figure class="main"><a href="../img/trend/notion-board.jpg" class="zoom"><img src="../img/trend/notion-board.jpg" alt="The Notion board it fills. The problem groups and counts come from a real run; the titles are my own short summaries, and the Trend and Status values are examples." loading="lazy"></a><figcaption>The Notion board it fills. The problem groups and counts come from a real run; the titles are my own short summaries, and the Trend and Status values are examples.</figcaption></figure></section>
+
+
+<div class="p-body">
+  <section class="p-about">
+    <h2>What it is</h2>
+    <p>Good business ideas usually start with someone complaining. Trend Finder reads posts from communities I pick, finds the ones that describe a real pain, and groups them into problems ranked by how often and how loudly people mention them.</p><p>Each morning it updates a Notion database where I mark problems as New, Exploring, Building or Pass. It never overwrites my notes or status, and it tracks whether each problem is rising or fading over time.</p>
+  </section>
+  <section class="p-built">
+    <h2>How it's built</h2>
+    <ul><li>Python package with <code>collect</code>, <code>analyze</code>, <code>sync</code> and <code>notion-check</code> commands.</li><li>VADER sentiment plus a custom pain score; TF-IDF vectors and agglomerative clustering (cosine distance) in scikit-learn to group posts.</li><li>SQLite stores posts, problems and which Notion row belongs to which problem.</li><li>A lock file stops two runs from overlapping; pytest covers the analysis and the Notion sync.</li></ul>
+  </section>
+</div>
+
+<section class="p-features">
+  <h2>Features</h2>
+  <ul><li><h3>Many sources</h3><p>Subreddits, Hacker News, 1–2 star App Store reviews, Google News and Google Trends.</p></li><li><h3>Pain detection</h3><p>Scores each post for complaint language and sentiment, so venting beats small talk.</p></li><li><h3>Problem grouping</h3><p>Clusters similar complaints into one problem with its most distinctive words.</p></li><li><h3>Trends</h3><p>NEW, Rising, Steady or Falling, comparing the last 7 days with the weeks before.</p></li><li><h3>Notion sync</h3><p>Creates and updates rows, keeps my Status and Notes untouched, and never deletes anything.</p></li><li><h3>Categories you edit</h3><p>One YAML file sets the categories, subreddits, keywords and app IDs.</p></li><li><h3>Runs itself</h3><p>A scheduled task collects every morning and logs any failed source.</p></li><li><h3>Free</h3><p>Runs on my laptop with no paid APIs.</p></li></ul>
+</section>
+
+<nav class="p-next" aria-label="More projects">
+  <a href="desk-display.html"><span>← Previous</span>Desk Display</a>
+  <a href="tutor.html" class="r"><span>Next →</span>Tutor</a>
+</nav>
+</main>
+
+<footer>
+  <p>© 2026 Luke Polich · Hand-built, no frameworks · Hosted on GitHub Pages</p>
+</footer>
+
+<div class="lightbox" hidden><img alt=""><button type="button" aria-label="Close">×</button></div>
+<script src="../site.js"></script>
+</body>
+</html>

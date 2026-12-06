@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="navy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tutor · Luke Polich</title>
+<meta name="description" content="Upload class files and get clean, searchable study notes, with the equations intact.">
+<meta property="og:title" content="Tutor · Luke Polich">
+<meta property="og:description" content="Upload class files and get clean, searchable study notes, with the equations intact.">
+<meta property="og:image" content="https://lukepolich.github.io/img/tutor/pipeline.jpg">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="project">
+
+<header class="top">
+  <a class="brand" href="../" aria-label="Home">
+    <span class="mark" aria-hidden="true">LP</span>
+    <span>Luke Polich</span>
+  </a>
+  <nav>
+    <a href="../#work">Work</a>
+    <a href="../#about">About</a>
+    <a href="https://github.com/lukepolich" rel="me">GitHub</a>
+    <div class="themes" role="group" aria-label="Theme">
+      <button data-set="navy" aria-label="Navy theme" title="Navy"></button>
+      <button data-set="hud" aria-label="HUD theme" title="HUD"></button>
+      <button data-set="light" aria-label="Light theme" title="Light"></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+<a class="back" href="../#work">← All projects</a>
+<section class="p-hero">
+  <div class="p-badge c-tutor" aria-hidden="true"></div>
+  <p class="kicker">Web app</p>
+  <h1>Tutor</h1>
+  <p class="lede">Upload class files and get clean, searchable study notes, with the equations intact.</p>
+  <p class="tags"><span>Next.js</span><span>TypeScript</span><span>Supabase</span><span>Gemini</span><span>Playwright</span></p>
+  <dl class="p-meta"><div><dt>Status</dt><dd>Phase 1 built</dd></div><div><dt>Platform</dt><dd>Web, laptop and phone</dd></div><div><dt>Hosting</dt><dd>Vercel + Supabase</dd></div></dl>
+</section>
+
+<section class="gallery" aria-label="Screenshots"><figure class="main"><a href="../img/tutor/pipeline.jpg" class="zoom"><img src="../img/tutor/pipeline.jpg" alt="How Tutor works: upload, let Gemini read each page, then study the clean version. An illustration in the app&#x27;s own colours." loading="lazy"></a><figcaption>How Tutor works: upload, let Gemini read each page, then study the clean version. An illustration in the app&#x27;s own colours.</figcaption></figure></section>
+
+
+<div class="p-body">
+  <section class="p-about">
+    <h2>What it is</h2>
+    <p>Class material comes as PDFs, slide decks, phone photos of whiteboards and Word files. Tutor turns all of it into one consistent format: clean Markdown per page, with math rendered properly, that I can read and edit on my laptop or phone.</p><p>It&#x27;s a single-user Next.js app on Supabase with row-level security. Gemini reads pages a few at a time, and anything it can&#x27;t read is flagged so I can retry or type it myself.</p>
+  </section>
+  <section class="p-built">
+    <h2>How it's built</h2>
+    <ul><li>Next.js App Router, TypeScript and Tailwind v4.</li><li>Supabase for auth, Postgres and storage, with row-level security on every table.</li><li>Gemini for reading pages and embeddings; a fake AI provider for tests.</li><li>Unit tests (Vitest), integration tests against Supabase, and end-to-end tests with Playwright.</li><li>Long reads use Vercel Fluid compute to fit within the function time limit.</li></ul>
+  </section>
+</div>
+
+<section class="p-features">
+  <h2>Features</h2>
+  <ul><li><h3>Any class file</h3><p>PDF, slides, photos and Word documents.</p></li><li><h3>AI page reading</h3><p>Gemini converts each page to Markdown, handwriting and equations included.</p></li><li><h3>Math that renders</h3><p>Equations display properly with KaTeX.</p></li><li><h3>Edit anything</h3><p>Fix a page by hand; edited pages are marked and kept.</p></li><li><h3>Side by side</h3><p>On a laptop, the original PDF sits next to the clean text and jumps to the same page.</p></li><li><h3>Phone friendly</h3><p>Installable from the browser, with links to the original page on small screens.</p></li><li><h3>Classes</h3><p>Organise documents by class, rename or archive.</p></li><li><h3>Coming next</h3><p>Flashcards, practice questions, tests, notes and chat, built on the same pages.</p></li></ul>
+</section>
+
+<nav class="p-next" aria-label="More projects">
+  <a href="trend-finder.html"><span>← Previous</span>Trend Finder</a>
+  <a href="ai-cabinet.html" class="r"><span>Next →</span>AI Cabinet</a>
+</nav>
+</main>
+
+<footer>
+  <p>© 2026 Luke Polich · Hand-built, no frameworks · Hosted on GitHub Pages</p>
+</footer>
+
+<div class="lightbox" hidden><img alt=""><button type="button" aria-label="Close">×</button></div>
+<script src="../site.js"></script>
+</body>
+</html>

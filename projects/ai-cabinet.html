@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="navy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Cabinet · Luke Polich</title>
+<meta name="description" content="Before a big decision, Claude convenes a board of advisors instead of answering in one pass.">
+<meta property="og:title" content="AI Cabinet · Luke Polich">
+<meta property="og:description" content="Before a big decision, Claude convenes a board of advisors instead of answering in one pass.">
+<meta property="og:image" content="https://lukepolich.github.io/img/cabinet/flow.jpg">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="project">
+
+<header class="top">
+  <a class="brand" href="../" aria-label="Home">
+    <span class="mark" aria-hidden="true">LP</span>
+    <span>Luke Polich</span>
+  </a>
+  <nav>
+    <a href="../#work">Work</a>
+    <a href="../#about">About</a>
+    <a href="https://github.com/lukepolich" rel="me">GitHub</a>
+    <div class="themes" role="group" aria-label="Theme">
+      <button data-set="navy" aria-label="Navy theme" title="Navy"></button>
+      <button data-set="hud" aria-label="HUD theme" title="HUD"></button>
+      <button data-set="light" aria-label="Light theme" title="Light"></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+<a class="back" href="../#work">← All projects</a>
+<section class="p-hero">
+  <div class="p-badge c-cabinet" aria-hidden="true"></div>
+  <p class="kicker">Claude Code plugin</p>
+  <h1>AI Cabinet</h1>
+  <p class="lede">Before a big decision, Claude convenes a board of advisors instead of answering in one pass.</p>
+  <p class="tags"><span>Claude Code</span><span>Subagents</span><span>Skills</span><span>Hooks</span></p>
+  <dl class="p-meta"><div><dt>Status</dt><dd>Working</dd></div><div><dt>Platform</dt><dd>Claude Code</dd></div><div><dt>Use it</dt><dd>Automatic, or type /cabinet</dd></div></dl>
+</section>
+
+<section class="gallery" aria-label="Screenshots"><figure class="main"><a href="../img/cabinet/flow.jpg" class="zoom"><img src="../img/cabinet/flow.jpg" alt="The flow: a brief, independent advisors in parallel, a Chair, then a verdict." loading="lazy"></a><figcaption>The flow: a brief, independent advisors in parallel, a Chair, then a verdict.</figcaption></figure><figure class=""><a href="../img/cabinet/verdict.jpg" class="zoom"><img src="../img/cabinet/verdict.jpg" alt="An example verdict." loading="lazy"></a><figcaption>An example verdict.</figcaption></figure></section>
+
+
+<div class="p-body">
+  <section class="p-about">
+    <h2>What it is</h2>
+    <p>One-pass answers are fine for small questions but risky for big ones like a rewrite, a database choice or a career move. AI Cabinet makes Claude slow down: it writes a short brief, sends it to several advisors who can&#x27;t see each other&#x27;s answers, and has a Chair weigh them.</p><p>Simple questions skip the cabinet entirely, so it only costs time when the decision deserves it.</p>
+  </section>
+  <section class="p-built">
+    <h2>How it's built</h2>
+    <ul><li>A skill (<code>SKILL.md</code>) that decides when to convene and runs the deliberation, also exposed as <code>/cabinet</code>.</li><li>Four subagent definitions: Skeptic, Pragmatist, Specialist and Chair.</li><li>A session-start hook that reminds Claude the cabinet exists, so it actually gets used.</li><li>Written from a design spec and a step-by-step build plan, both kept in the repo.</li></ul>
+  </section>
+</div>
+
+<section class="p-features">
+  <h2>Features</h2>
+  <ul><li><h3>Skeptic</h3><p>Always sits. Looks for risks, failure modes and hidden costs.</p></li><li><h3>Pragmatist</h3><p>Always sits. Weighs effort, time, money and how reversible the choice is.</p></li><li><h3>Specialists</h3><p>One or two picked to fit the question, like a career coach or a database engineer.</p></li><li><h3>Chair&#x27;s verdict</h3><p>A pros and cons table, where the advisors agreed and disagreed, a recommendation with confidence, and what would change it.</p></li><li><h3>Independent opinions</h3><p>Every advisor sees only the brief, never the others&#x27; answers.</p></li><li><h3>Knows when to skip</h3><p>Decides whether a question is important enough before convening anyone.</p></li></ul>
+</section>
+
+<nav class="p-next" aria-label="More projects">
+  <a href="tutor.html"><span>← Previous</span>Tutor</a>
+  <a href="flipper-zero.html" class="r"><span>Next →</span>Flipper Zero</a>
+</nav>
+</main>
+
+<footer>
+  <p>© 2026 Luke Polich · Hand-built, no frameworks · Hosted on GitHub Pages</p>
+</footer>
+
+<div class="lightbox" hidden><img alt=""><button type="button" aria-label="Close">×</button></div>
+<script src="../site.js"></script>
+</body>
+</html>

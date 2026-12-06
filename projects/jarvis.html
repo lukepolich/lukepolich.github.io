@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="navy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jarvis · Luke Polich</title>
+<meta name="description" content="A push-to-talk assistant that answers from my real calendar, coursework and to-do list, on my PC or my phone.">
+<meta property="og:title" content="Jarvis · Luke Polich">
+<meta property="og:description" content="A push-to-talk assistant that answers from my real calendar, coursework and to-do list, on my PC or my phone.">
+<meta property="og:image" content="https://lukepolich.github.io/img/jarvis/phone-chat.jpg">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="project">
+
+<header class="top">
+  <a class="brand" href="../" aria-label="Home">
+    <span class="mark" aria-hidden="true">LP</span>
+    <span>Luke Polich</span>
+  </a>
+  <nav>
+    <a href="../#work">Work</a>
+    <a href="../#about">About</a>
+    <a href="https://github.com/lukepolich" rel="me">GitHub</a>
+    <div class="themes" role="group" aria-label="Theme">
+      <button data-set="navy" aria-label="Navy theme" title="Navy"></button>
+      <button data-set="hud" aria-label="HUD theme" title="HUD"></button>
+      <button data-set="light" aria-label="Light theme" title="Light"></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+<a class="back" href="../#work">← All projects</a>
+<section class="p-hero">
+  <div class="p-badge c-jarvis" aria-hidden="true"></div>
+  <p class="kicker">Voice assistant</p>
+  <h1>Jarvis</h1>
+  <p class="lede">A push-to-talk assistant that answers from my real calendar, coursework and to-do list, on my PC or my phone.</p>
+  <p class="tags"><span>Python</span><span>Claude</span><span>MCP</span><span>Whisper</span><span>Piper TTS</span></p>
+  <dl class="p-meta"><div><dt>Status</dt><dd>Version 1 working</dd></div><div><dt>Platform</dt><dd>Windows PC + phone web app</dd></div><div><dt>In the app</dt><dd>It introduces itself as Janis</dd></div></dl>
+</section>
+
+<section class="gallery tall" aria-label="Screenshots"><figure class="main"><a href="../img/jarvis/phone-chat.jpg" class="zoom"><img src="../img/jarvis/phone-chat.jpg" alt="The phone app: ask about your week, your day, or add a task." loading="lazy"></a><figcaption>The phone app: ask about your week, your day, or add a task.</figcaption></figure><figure class=""><a href="../img/jarvis/phone-login.jpg" class="zoom"><img src="../img/jarvis/phone-login.jpg" alt="The phone app is locked behind a passcode." loading="lazy"></a><figcaption>The phone app is locked behind a passcode.</figcaption></figure></section>
+<p class="demo-note">Screenshots use made-up demo data, not my real accounts.</p>
+
+<div class="p-body">
+  <section class="p-about">
+    <h2>What it is</h2>
+    <p>Jarvis lets me ask &quot;What&#x27;s due this week?&quot; out loud and get a spoken answer built from my actual schedule. It runs inside Home Base on the PC and as an installable web app on my phone.</p><p>Speech-to-text and the voice both run locally on the PC. Claude does the thinking through Claude Code on my existing plan, locked down so the only things it can touch are Jarvis&#x27;s own four tools.</p>
+  </section>
+  <section class="p-built">
+    <h2>How it's built</h2>
+    <ul><li>Default brain: the Claude Code CLI, restricted to an MCP server Jarvis runs on 127.0.0.1 with a random port and token.</li><li>Optional Claude API mode with a paid key, stored in a separate secrets file.</li><li>Phone server with passcode login (6+ characters), rate limiting and lockouts.</li><li>Skills are small Python classes (schedule, tasks) that Claude calls as tools.</li><li>Test suite uses a fake Claude, a fake Claude Code runner and fake Google, so no test touches real accounts.</li></ul>
+  </section>
+</div>
+
+<section class="p-features">
+  <h2>Features</h2>
+  <ul><li><h3>Ask about your schedule</h3><p>Upcoming events, free time and what a given day looks like.</p></li><li><h3>Coursework aware</h3><p>Knows what&#x27;s due on Canvas and when.</p></li><li><h3>Tasks by voice</h3><p>List tasks or add one just by saying it.</p></li><li><h3>Push to talk anywhere</h3><p>A panel in Home Base on the PC and a phone app over Tailscale.</p></li><li><h3>Local voice</h3><p>Whisper transcribes and Piper speaks, both on the PC; no audio goes to a cloud speech service.</p></li><li><h3>Shared history</h3><p>A conversation started on the PC shows up on the phone, and the other way round.</p></li></ul>
+</section>
+
+<nav class="p-next" aria-label="More projects">
+  <a href="home-base.html"><span>← Previous</span>Home Base</a>
+  <a href="desk-display.html" class="r"><span>Next →</span>Desk Display</a>
+</nav>
+</main>
+
+<footer>
+  <p>© 2026 Luke Polich · Hand-built, no frameworks · Hosted on GitHub Pages</p>
+</footer>
+
+<div class="lightbox" hidden><img alt=""><button type="button" aria-label="Close">×</button></div>
+<script src="../site.js"></script>
+</body>
+</html>

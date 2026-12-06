@@ -7,7 +7,7 @@
 <meta name="description" content="Apps, AI assistants, games and hardware projects built by Luke Polich.">
 <meta property="og:title" content="Luke Polich · Projects">
 <meta property="og:description" content="Apps, AI assistants, games and hardware projects I build and use every day.">
-<meta property="og:image" content="https://lukepolich.github.io/img/page-note.png">
+<meta property="og:image" content="https://lukepolich.github.io/img/notes/page-note.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -59,10 +59,11 @@
       <li>Every push: tests run, a Mac in GitHub Actions builds the .ipa and publishes a release</li>
     </ul>
     <p class="tags"><span>JavaScript</span><span>Canvas</span><span>IndexedDB</span><span>Swift · WKWebView</span><span>GitHub Actions</span></p>
+    <p class="cta"><a class="btn" href="projects/notes.html">See the full project</a></p>
   </div>
   <figure class="shots">
-    <img src="img/page-note.png" alt="A Notes page with handwriting, a highlighted line and a diagram of a cell" width="2360" height="1640" loading="lazy">
-    <img src="img/whiteboard.png" alt="A Notes whiteboard with three connected boxes" width="2360" height="1640" loading="lazy">
+    <img src="img/notes/page-note.png" alt="A Notes page with handwriting, a highlighted line and a diagram of a cell" width="2360" height="1640" loading="lazy">
+    <img src="img/notes/whiteboard.png" alt="A Notes whiteboard with three connected boxes" width="2360" height="1640" loading="lazy">
   </figure>
 </section>
 
@@ -80,23 +81,19 @@
   <div class="grid">
 
     <article class="card" data-cat="app">
-      <div class="cover c-home" aria-hidden="true">
-        <svg viewBox="0 0 64 64"><rect x="8" y="10" width="48" height="36" rx="4"/><path d="M24 54h16M32 46v8"/><path d="M14 20h14M14 27h10M36 18h14v10H36zM14 36h36"/></svg>
-      </div>
+      <div class="cover c-home" aria-hidden="true"><img src="img/homebase/dashboard-dark.jpg" alt="" loading="lazy"></div>
       <div class="body">
-        <h3>Home Base</h3>
+        <h3><a href="projects/home-base.html">Home Base</a></h3>
         <p>A Windows desktop dashboard: Google Calendar, Canvas assignments, unread Gmail, recent Drive files, to-dos, a budget and daily trackers on one screen.</p>
         <p class="tags"><span>Python</span><span>pywebview</span><span>Google APIs</span><span>OAuth</span></p>
-        <p class="links"><a href="https://lukepolich.github.io/homebase/">Project page →</a></p>
+        <p class="links"><a class="more" href="projects/home-base.html">Details →</a></p>
       </div>
     </article>
 
     <article class="card" data-cat="ai">
-      <div class="cover c-jarvis" aria-hidden="true">
-        <svg viewBox="0 0 64 64"><rect x="24" y="8" width="16" height="28" rx="8"/><path d="M16 30a16 16 0 0 0 32 0M32 46v10M24 56h16"/></svg>
-      </div>
+      <div class="cover c-jarvis" aria-hidden="true"><img src="img/jarvis/phone-chat.jpg" alt="" loading="lazy"></div>
       <div class="body">
-        <h3>Jarvis</h3>
+        <h3><a href="projects/jarvis.html">Jarvis</a></h3>
         <p>A push-to-talk voice assistant inside Home Base and on my phone. Ask "what's due this week?" and it answers from my real calendar, coursework and tasks.</p>
         <p class="tags"><span>Python</span><span>Claude</span><span>MCP</span><span>Whisper</span><span>Piper TTS</span></p>
         <p class="links"><span class="muted">Local speech-to-text and voice · tools locked down over MCP</span></p>
@@ -104,11 +101,9 @@
     </article>
 
     <article class="card" data-cat="app hardware">
-      <div class="cover c-desk" aria-hidden="true">
-        <svg viewBox="0 0 64 64"><rect x="6" y="16" width="52" height="30" rx="5"/><path d="M14 26h12M14 33h8"/><circle cx="44" cy="31" r="7"/><path d="M42 28l5 3-5 3z"/><path d="M22 54h20"/></svg>
-      </div>
+      <div class="cover c-desk" aria-hidden="true"><img src="img/desk/navy.jpg" alt="" loading="lazy"></div>
       <div class="body">
-        <h3>Desk Display</h3>
+        <h3><a href="projects/desk-display.html">Desk Display</a></h3>
         <p>Turns an old Pixel into a sideways desk display: clock, weather, Spotify with playback controls, my teams' scores and the best live games elsewhere.</p>
         <p class="tags"><span>Node.js</span><span>Spotify API</span><span>ESPN feed</span><span>Open-Meteo</span></p>
         <p class="links"><span class="muted">Night mode · burn-in shift · 5 themes</span></p>
@@ -116,11 +111,9 @@
     </article>
 
     <article class="card" data-cat="ai">
-      <div class="cover c-trend" aria-hidden="true">
-        <svg viewBox="0 0 64 64"><path d="M8 52h48"/><path d="M12 44l12-12 9 7 17-19"/><path d="M42 20h8v8"/></svg>
-      </div>
+      <div class="cover c-trend" aria-hidden="true"><img src="img/trend/notion-board.jpg" alt="" loading="lazy"></div>
       <div class="body">
-        <h3>Trend Finder</h3>
+        <h3><a href="projects/trend-finder.html">Trend Finder</a></h3>
         <p>Finds the problems people complain about online, groups and ranks them, tracks whether each is rising or falling, and syncs them to a Notion board of business ideas.</p>
         <p class="tags"><span>Python</span><span>scikit-learn</span><span>VADER</span><span>Notion API</span></p>
         <p class="links"><span class="muted">Runs daily on a schedule</span></p>
@@ -128,11 +121,9 @@
     </article>
 
     <article class="card" data-cat="app ai">
-      <div class="cover c-tutor" aria-hidden="true">
-        <svg viewBox="0 0 64 64"><path d="M8 16c8-4 16-4 24 2 8-6 16-6 24-2v34c-8-4-16-4-24 2-8-6-16-6-24-2z"/><path d="M32 18v34"/></svg>
-      </div>
+      <div class="cover c-tutor" aria-hidden="true"><img src="img/tutor/pipeline.jpg" alt="" loading="lazy"></div>
       <div class="body">
-        <h3>Tutor</h3>
+        <h3><a href="projects/tutor.html">Tutor</a></h3>
         <p>A study web app: upload class PDFs, slides, photos or Word files, have Gemini read them into clean Markdown, and study from the result on laptop or phone.</p>
         <p class="tags"><span>Next.js</span><span>TypeScript</span><span>Supabase</span><span>Gemini</span><span>Playwright</span></p>
         <p class="links"><span class="muted">Deployed on Vercel · row-level security</span></p>
@@ -141,11 +132,9 @@
 
 
     <article class="card" data-cat="ai">
-      <div class="cover c-cabinet" aria-hidden="true">
-        <svg viewBox="0 0 64 64"><circle cx="32" cy="18" r="6"/><circle cx="14" cy="34" r="5"/><circle cx="50" cy="34" r="5"/><circle cx="22" cy="50" r="5"/><circle cx="42" cy="50" r="5"/><path d="M32 24v8M18 36l10-2M46 36l-10-2M25 46l5-10M39 46l-5-10"/></svg>
-      </div>
+      <div class="cover c-cabinet" aria-hidden="true"><img src="img/cabinet/flow.jpg" alt="" loading="lazy"></div>
       <div class="body">
-        <h3>AI Cabinet</h3>
+        <h3><a href="projects/ai-cabinet.html">AI Cabinet</a></h3>
         <p>A Claude Code plugin that convenes an advisory board before big decisions: a Skeptic, a Pragmatist and a specialist argue in parallel, then a Chair writes the verdict.</p>
         <p class="tags"><span>Claude Code</span><span>Subagents</span><span>Skills</span><span>Hooks</span></p>
         <p class="links"><span class="muted">Skips the cabinet for simple questions</span></p>
@@ -153,11 +142,9 @@
     </article>
 
     <article class="card" data-cat="hardware">
-      <div class="cover c-flipper" aria-hidden="true">
-        <svg viewBox="0 0 64 64"><rect x="8" y="14" width="48" height="36" rx="12"/><rect x="16" y="22" width="20" height="14" rx="2"/><circle cx="46" cy="32" r="5"/><path d="M18 30h4M26 30h6"/></svg>
-      </div>
+      <div class="cover c-flipper" aria-hidden="true"><img src="img/flipper/screens.jpg" alt="" loading="lazy"></div>
       <div class="body">
-        <h3>Flipper Zero</h3>
+        <h3><a href="projects/flipper-zero.html">Flipper Zero</a></h3>
         <p>Custom apps, animated asset packs and LJP-OS, my own fork of the Flipper firmware. A way to learn embedded C and the Flipper SDK by shipping small, real things.</p>
         <p class="tags"><span>C</span><span>ufbt</span><span>Momentum SDK</span><span>Pixel art</span></p>
         <p class="links"><span class="muted">In progress</span></p>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="navy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Base · Luke Polich</title>
+<meta name="description" content="One screen for my whole day: calendar, coursework, email, files, to-dos, budget and habits.">
+<meta property="og:title" content="Home Base · Luke Polich">
+<meta property="og:description" content="One screen for my whole day: calendar, coursework, email, files, to-dos, budget and habits.">
+<meta property="og:image" content="https://lukepolich.github.io/img/homebase/dashboard-dark.jpg">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="project">
+
+<header class="top">
+  <a class="brand" href="../" aria-label="Home">
+    <span class="mark" aria-hidden="true">LP</span>
+    <span>Luke Polich</span>
+  </a>
+  <nav>
+    <a href="../#work">Work</a>
+    <a href="../#about">About</a>
+    <a href="https://github.com/lukepolich" rel="me">GitHub</a>
+    <div class="themes" role="group" aria-label="Theme">
+      <button data-set="navy" aria-label="Navy theme" title="Navy"></button>
+      <button data-set="hud" aria-label="HUD theme" title="HUD"></button>
+      <button data-set="light" aria-label="Light theme" title="Light"></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+<a class="back" href="../#work">← All projects</a>
+<section class="p-hero">
+  <div class="p-badge c-home" aria-hidden="true"></div>
+  <p class="kicker">Windows desktop app</p>
+  <h1>Home Base</h1>
+  <p class="lede">One screen for my whole day: calendar, coursework, email, files, to-dos, budget and habits.</p>
+  <p class="tags"><span>Python</span><span>pywebview</span><span>JavaScript</span><span>Google APIs</span><span>OAuth</span></p>
+  <dl class="p-meta"><div><dt>Status</dt><dd>Working, opens every morning</dd></div><div><dt>Platform</dt><dd>Windows</dd></div><div><dt>Links</dt><dd><a href="https://lukepolich.github.io/homebase/">Project page</a></dd></div></dl>
+</section>
+
+<section class="gallery" aria-label="Screenshots"><figure class="main"><a href="../img/homebase/dashboard-dark.jpg" class="zoom"><img src="../img/homebase/dashboard-dark.jpg" alt="The Home tab: what&#x27;s next, coursework due, open tasks, budget and unread mail at a glance." loading="lazy"></a><figcaption>The Home tab: what&#x27;s next, coursework due, open tasks, budget and unread mail at a glance.</figcaption></figure><figure class=""><a href="../img/homebase/dashboard-light.jpg" class="zoom"><img src="../img/homebase/dashboard-light.jpg" alt="Light theme." loading="lazy"></a><figcaption>Light theme.</figcaption></figure><figure class=""><a href="../img/homebase/budget-trackers.jpg" class="zoom"><img src="../img/homebase/budget-trackers.jpg" alt="Recent Drive files, the monthly budget with pace tracking, and daily trackers." loading="lazy"></a><figcaption>Recent Drive files, the monthly budget with pace tracking, and daily trackers.</figcaption></figure><figure class=""><a href="../img/homebase/dashboard-claude.jpg" class="zoom"><img src="../img/homebase/dashboard-claude.jpg" alt="Claude theme." loading="lazy"></a><figcaption>Claude theme.</figcaption></figure></section>
+<p class="demo-note">Screenshots use made-up demo data, not my real accounts.</p>
+
+<div class="p-body">
+  <section class="p-about">
+    <h2>What it is</h2>
+    <p>I was checking five tabs every morning: Google Calendar, Canvas, Gmail, Drive and a notes app for to-dos. Home Base pulls all of it into one desktop window that opens on startup and refreshes itself.</p><p>It&#x27;s a Python app with a web front end. Python talks to Google with its own OAuth key and keeps my data in a local file; the interface is hand-written HTML, CSS and JavaScript shown in a native window by pywebview.</p>
+  </section>
+  <section class="p-built">
+    <h2>How it's built</h2>
+    <ul><li>Python backend (Google Calendar, Gmail and Drive APIs) exposed to JavaScript through pywebview's bridge.</li><li>Front end is about 2,000 lines of vanilla JavaScript: drag-to-rearrange widgets, tabs, themes and keyboard shortcuts.</li><li>Data lives in one JSON file in AppData, with backup export; nothing is stored in the project folder.</li><li>Ships as a signed-Python shortcut instead of an .exe so it runs with Windows Smart App Control on.</li><li>Hosts the Jarvis voice panel when it's installed.</li></ul>
+  </section>
+</div>
+
+<section class="p-features">
+  <h2>Features</h2>
+  <ul><li><h3>Summary bar</h3><p>Next event, coursework due soon, open tasks, budget left and unread mail across the top.</p></li><li><h3>Calendar</h3><p>Agenda, week and month views across any of my Google calendars, plus custom tabs with their own calendars.</p></li><li><h3>Canvas coursework</h3><p>Assignments read from the Canvas calendar feed, grouped by course, with check-offs that stick.</p></li><li><h3>Mail widgets</h3><p>Unread, starred or custom-search inboxes, for more than one email account.</p></li><li><h3>To-dos and ideas</h3><p>Tasks with due dates, and an ideas list that feeds a 3-D mind map.</p></li><li><h3>Budget</h3><p>A monthly budget with categories, recent spending and an &#x27;ahead of pace&#x27; line.</p></li><li><h3>Daily trackers</h3><p>Sleep, workouts, study hours, water, or anything I make up, with 14-day charts.</p></li><li><h3>Focus, whiteboard and mini window</h3><p>Focus mode hides everything but what I choose; a whiteboard and an always-on-top mini window open in their own windows.</p></li></ul>
+</section>
+
+<nav class="p-next" aria-label="More projects">
+  <a href="notes.html"><span>← Previous</span>Notes</a>
+  <a href="jarvis.html" class="r"><span>Next →</span>Jarvis</a>
+</nav>
+</main>
+
+<footer>
+  <p>© 2026 Luke Polich · Hand-built, no frameworks · Hosted on GitHub Pages</p>
+</footer>
+
+<div class="lightbox" hidden><img alt=""><button type="button" aria-label="Close">×</button></div>
+<script src="../site.js"></script>
+</body>
+</html>

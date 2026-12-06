@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="navy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desk Display · Luke Polich</title>
+<meta name="description" content="An old Pixel turned into a sideways desk display: clock, weather, Spotify and live scores.">
+<meta property="og:title" content="Desk Display · Luke Polich">
+<meta property="og:description" content="An old Pixel turned into a sideways desk display: clock, weather, Spotify and live scores.">
+<meta property="og:image" content="https://lukepolich.github.io/img/desk/navy.jpg">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="project">
+
+<header class="top">
+  <a class="brand" href="../" aria-label="Home">
+    <span class="mark" aria-hidden="true">LP</span>
+    <span>Luke Polich</span>
+  </a>
+  <nav>
+    <a href="../#work">Work</a>
+    <a href="../#about">About</a>
+    <a href="https://github.com/lukepolich" rel="me">GitHub</a>
+    <div class="themes" role="group" aria-label="Theme">
+      <button data-set="navy" aria-label="Navy theme" title="Navy"></button>
+      <button data-set="hud" aria-label="HUD theme" title="HUD"></button>
+      <button data-set="light" aria-label="Light theme" title="Light"></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+<a class="back" href="../#work">← All projects</a>
+<section class="p-hero">
+  <div class="p-badge c-desk" aria-hidden="true"></div>
+  <p class="kicker">Phone + Node.js server</p>
+  <h1>Desk Display</h1>
+  <p class="lede">An old Pixel turned into a sideways desk display: clock, weather, Spotify and live scores.</p>
+  <p class="tags"><span>Node.js</span><span>Spotify API</span><span>ESPN feed</span><span>Open-Meteo</span></p>
+  <dl class="p-meta"><div><dt>Status</dt><dd>Working, on my desk</dd></div><div><dt>Platform</dt><dd>Any phone browser + a PC on the same Wi-Fi</dd></div><div><dt>Cost</dt><dd>Free: no keys needed for weather or scores</dd></div></dl>
+</section>
+
+<section class="gallery" aria-label="Screenshots"><figure class="main"><a href="../img/desk/navy.jpg" class="zoom"><img src="../img/desk/navy.jpg" alt="Navy theme: clock and forecast, now playing with controls, my teams and the best live game." loading="lazy"></a><figcaption>Navy theme: clock and forecast, now playing with controls, my teams and the best live game.</figcaption></figure><figure class=""><a href="../img/desk/hud.jpg" class="zoom"><img src="../img/desk/hud.jpg" alt="HUD theme with a custom accent colour." loading="lazy"></a><figcaption>HUD theme with a custom accent colour.</figcaption></figure><figure class=""><a href="../img/desk/light.jpg" class="zoom"><img src="../img/desk/light.jpg" alt="Light theme." loading="lazy"></a><figcaption>Light theme.</figcaption></figure></section>
+<p class="demo-note">Screenshots use made-up demo data, not my real accounts.</p>
+
+<div class="p-body">
+  <section class="p-about">
+    <h2>What it is</h2>
+    <p>My old Pixel was sitting in a drawer, so I gave it a job. A small server on my PC gathers the weather, what&#x27;s playing on Spotify and sports scores, and the phone just shows a web page from it over Wi-Fi.</p><p>Settings are saved on the PC, so changing them on the phone or in a desktop browser always stays in sync.</p>
+  </section>
+  <section class="p-built">
+    <h2>How it's built</h2>
+    <ul><li>Zero-dependency Node.js server: settings API, Spotify sign-in (PKCE) and data fetching with caching.</li><li><code>lib/sports.js</code> turns ESPN's public scoreboard into games and ranks 'big games'; covered by <code>node --test</code>.</li><li>Front end is plain HTML/CSS/JS sized for a sideways phone.</li><li>Spotify tokens stay on the PC; sign-in only works from the PC itself.</li></ul>
+  </section>
+</div>
+
+<section class="p-features">
+  <h2>Features</h2>
+  <ul><li><h3>Clock and weather</h3><p>Big clock, current conditions and a five-step forecast for any city, in °F or °C.</p></li><li><h3>Spotify</h3><p>Album art, progress and play/pause/skip for whatever is playing on any of my devices.</p></li><li><h3>My teams</h3><p>NFL, NBA, MLB, NHL, college, WNBA, MLS and Premier League teams with last and next games.</p></li><li><h3>Big games</h3><p>Picks the most interesting live games in leagues I choose.</p></li><li><h3>Night mode</h3><p>Dims the screen between two times.</p></li><li><h3>Burn-in protection</h3><p>Shifts everything a few pixels every 3 minutes.</p></li><li><h3>Five themes</h3><p>Navy, HUD, Dark, Light and OLED, with any accent colour.</p></li><li><h3>One-tap full screen</h3><p>Add to the home screen and it launches like an app.</p></li></ul>
+</section>
+
+<nav class="p-next" aria-label="More projects">
+  <a href="jarvis.html"><span>← Previous</span>Jarvis</a>
+  <a href="trend-finder.html" class="r"><span>Next →</span>Trend Finder</a>
+</nav>
+</main>
+
+<footer>
+  <p>© 2026 Luke Polich · Hand-built, no frameworks · Hosted on GitHub Pages</p>
+</footer>
+
+<div class="lightbox" hidden><img alt=""><button type="button" aria-label="Close">×</button></div>
+<script src="../site.js"></script>
+</body>
+</html>
