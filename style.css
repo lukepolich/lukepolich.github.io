@@ -223,7 +223,8 @@ footer { padding: 40px 0 50px; color: var(--muted); font-size: 14px; border-top:
   .cols { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
-  .top nav > a:not([rel]) { display: none; }
+  .top nav > a[href$="#work"] { display: none; }
+  .top nav { gap: 16px; }
   .hero { padding: 40px 0 44px; }
   .feature h2 { font-size: 36px; }
 }
@@ -297,3 +298,30 @@ code { font: 500 .88em "JetBrains Mono", monospace; background: var(--tag); padd
 .c-jarvis img { object-position: center 18%; }
 .c-flipper img, .c-cabinet img, .c-tutor img { object-position: center; }
 .card:hover .cover img { transform: scale(1.04); }
+
+/* ---------- About page ---------- */
+.about-page .p-hero h1 em { font-style: normal; color: var(--accent); }
+.story { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: start; margin-top: 30px; }
+.story h2, .mission h2 { font-size: 32px; margin-bottom: 20px; }
+.story-text p { font-size: 18px; margin: 0 0 18px; }
+.pull {
+  border-left: 3px solid var(--accent); padding: 4px 0 4px 18px;
+  font: 600 21px/1.4 var(--font-display) !important; color: var(--text);
+}
+.story-shot { display: block; text-decoration: none; position: sticky; top: 24px; }
+.story-shot img { border-radius: 14px; border: 1px solid var(--line); box-shadow: 0 18px 50px rgba(0, 0, 0, .3); }
+.story-shot span { display: block; margin-top: 12px; font-weight: 600; }
+.mission {
+  margin-top: 96px; padding: 48px; border-radius: 24px;
+  background: var(--card); border: 1px solid var(--line); max-width: 860px;
+}
+.mission h2 { font-size: clamp(30px, 4vw, 42px); }
+.mission p:not(.kicker):not(.cta) { font-size: 18px; color: var(--muted); margin: 0 0 16px; }
+.mission .cta { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 12px; }
+.btn.ghost { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+.top nav > a[aria-current="page"] { color: var(--text); }
+@media (max-width: 860px) {
+  .story { grid-template-columns: 1fr; gap: 32px; }
+  .story-shot { position: static; }
+  .mission { padding: 28px; }
+}
